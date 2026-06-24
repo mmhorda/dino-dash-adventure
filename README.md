@@ -4,7 +4,7 @@ A colorful, kid-friendly side-scrolling runner game starring a speedy dinosaur.
 
 ## Play online
 
-Once GitHub Pages is enabled, play it here:
+Play it in your browser here:
 
 https://mmhorda.github.io/dino-dash-adventure/
 
